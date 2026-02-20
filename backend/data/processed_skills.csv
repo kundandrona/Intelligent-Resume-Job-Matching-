@@ -1,0 +1,130 @@
+skill_name,category,popularity_score,demand_score,avg_salary_impact
+Python,Programming Languages,4,35,7196
+JavaScript,Programming Languages,83,4,15409
+Java,Programming Languages,53,65,17110
+C++,Programming Languages,51,45,11636
+C#,Programming Languages,13,83,5045
+Go,Programming Languages,58,95,20345
+Rust,Programming Languages,29,70,13842
+Swift,Programming Languages,51,57,13642
+Kotlin,Programming Languages,31,6,16417
+TypeScript,Programming Languages,65,56,12336
+PHP,Programming Languages,87,44,17810
+Ruby,Programming Languages,95,53,17906
+Scala,Programming Languages,64,59,19722
+R,Programming Languages,53,61,15336
+MATLAB,Programming Languages,29,23,21581
+Perl,Programming Languages,88,88,6708
+Shell,Programming Languages,21,19,7123
+Bash,Programming Languages,56,60,13690
+PowerShell,Programming Languages,65,30,6787
+Assembly,Programming Languages,50,66,15997
+HTML,Web Technologies,44,9,24060
+CSS,Web Technologies,48,83,19751
+React,Web Technologies,85,15,8273
+Angular,Web Technologies,32,53,7415
+Vue.js,Web Technologies,54,40,13867
+Node.js,Web Technologies,91,63,7382
+Express.js,Web Technologies,90,22,16458
+Django,Web Technologies,17,7,15109
+Flask,Web Technologies,4,49,15111
+Spring Boot,Web Technologies,76,93,14650
+ASP.NET,Web Technologies,33,36,7529
+Laravel,Web Technologies,55,16,11866
+Ruby on Rails,Web Technologies,51,72,15170
+GraphQL,Web Technologies,90,95,8688
+REST API,Web Technologies,98,75,6981
+Webpack,Web Technologies,34,21,19949
+Babel,Web Technologies,6,30,7036
+SQL,Databases,15,25,21851
+MySQL,Databases,76,54,5366
+PostgreSQL,Databases,9,57,6086
+MongoDB,Databases,2,4,11323
+Redis,Databases,30,43,13987
+Oracle,Databases,36,6,8132
+SQLite,Databases,56,39,23991
+Cassandra,Databases,94,42,13640
+DynamoDB,Databases,75,28,22390
+Elasticsearch,Databases,50,60,9502
+Neo4j,Databases,95,57,21708
+InfluxDB,Databases,73,43,19471
+CouchDB,Databases,16,80,22899
+MariaDB,Databases,95,17,10922
+AWS,Cloud & DevOps,3,17,15767
+Azure,Cloud & DevOps,66,70,17510
+GCP,Cloud & DevOps,60,35,11857
+Docker,Cloud & DevOps,44,60,7004
+Kubernetes,Cloud & DevOps,25,11,15702
+Terraform,Cloud & DevOps,84,5,23652
+Jenkins,Cloud & DevOps,71,21,23792
+GitLab CI,Cloud & DevOps,92,89,19321
+GitHub Actions,Cloud & DevOps,41,36,6713
+Ansible,Cloud & DevOps,94,37,9092
+Chef,Cloud & DevOps,77,51,10756
+Puppet,Cloud & DevOps,41,33,18254
+Vagrant,Cloud & DevOps,44,17,24515
+VMware,Cloud & DevOps,50,32,8300
+OpenStack,Cloud & DevOps,37,57,6343
+Machine Learning,Machine Learning & AI,56,25,21283
+Deep Learning,Machine Learning & AI,53,37,13694
+Neural Networks,Machine Learning & AI,49,13,6698
+TensorFlow,Machine Learning & AI,39,94,15566
+PyTorch,Machine Learning & AI,10,70,8976
+Scikit-learn,Machine Learning & AI,58,2,20380
+Keras,Machine Learning & AI,46,30,11698
+OpenCV,Machine Learning & AI,84,50,23656
+NLP,Machine Learning & AI,86,8,23984
+Computer Vision,Machine Learning & AI,94,94,6846
+Natural Language Processing,Machine Learning & AI,98,36,23107
+Data Mining,Machine Learning & AI,37,4,19079
+Predictive Analytics,Machine Learning & AI,75,94,21548
+Statistical Analysis,Machine Learning & AI,29,35,19963
+Reinforcement Learning,Machine Learning & AI,75,52,14763
+Data Analysis,Data Science,66,36,21116
+Data Visualization,Data Science,66,65,23658
+Pandas,Data Science,30,77,8097
+NumPy,Data Science,6,71,16031
+Matplotlib,Data Science,94,37,12763
+Seaborn,Data Science,4,23,19180
+Plotly,Data Science,86,17,12322
+Tableau,Data Science,34,58,10481
+Power BI,Data Science,89,29,13423
+Jupyter,Data Science,18,81,15799
+Apache Spark,Data Science,80,89,17746
+Hadoop,Data Science,86,66,12133
+Kafka,Data Science,37,18,24724
+Airflow,Data Science,5,9,9914
+iOS Development,Mobile Development,27,55,21745
+Android Development,Mobile Development,4,95,15782
+React Native,Mobile Development,57,68,20373
+Flutter,Mobile Development,7,83,12707
+Xamarin,Mobile Development,38,40,6290
+Mobile App Development,Mobile Development,48,18,9578
+App Store,Mobile Development,84,90,12317
+Google Play,Mobile Development,34,33,20708
+Cybersecurity,Cybersecurity,21,70,14378
+Network Security,Cybersecurity,36,66,16568
+Information Security,Cybersecurity,33,7,16757
+Penetration Testing,Cybersecurity,29,78,13344
+Ethical Hacking,Cybersecurity,31,18,12765
+Cryptography,Cybersecurity,90,99,13634
+Security Auditing,Cybersecurity,58,36,18714
+Incident Response,Cybersecurity,30,36,16611
+Agile,Project Management,19,6,9655
+Scrum,Project Management,91,83,11497
+Kanban,Project Management,29,43,19050
+Project Management,Project Management,72,64,11509
+JIRA,Project Management,29,71,11256
+Confluence,Project Management,70,63,21892
+Trello,Project Management,81,27,6742
+Asana,Project Management,98,70,22121
+Leadership,Soft Skills,97,4,13962
+Communication,Soft Skills,87,11,14815
+Teamwork,Soft Skills,68,22,6647
+Problem Solving,Soft Skills,77,39,8736
+Critical Thinking,Soft Skills,94,4,24199
+Time Management,Soft Skills,32,72,17274
+Customer Service,Soft Skills,34,69,7130
+Sales,Soft Skills,90,62,11082
+Marketing,Soft Skills,1,50,6963
+Public Speaking,Soft Skills,91,97,22238

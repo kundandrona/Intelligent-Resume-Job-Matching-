@@ -1,0 +1,437 @@
+ID,Category,Resume,Skills,Experience_Years,Education,Companies,Location,Created_Date
+RES_000,Backend Developer,"Experienced Backend Developer with 4 years of experience in SQL, JavaScript, Python.","SQL, JavaScript, Python",4,Bachelor's,Meta,"Boston, MA",2026-02-15
+RES_001,Full Stack Developer,"Experienced Full Stack Developer with 3 years of experience in JavaScript, Python, SQL.","JavaScript, Python, SQL",3,Bachelor's,"Intel, Splunk","Boston, MA",2026-02-15
+RES_002,Full Stack Developer,"Experienced Full Stack Developer with 6 years of experience in SQL, JavaScript, Python.","SQL, JavaScript, Python",6,Bachelor's,"Splunk, Google, Cisco","San Francisco, CA",2026-02-15
+RES_003,Data Science,"
+EXPERIENCE
+Senior Data Scientist | Tech Company | 2 years
+• Developed machine learning models using Matplotlib, Seaborn, SQL achieving 95% accuracy
+• Led data analysis projects resulting in 25% improvement in business metrics
+• Collaborated with cross-functional teams to implement data-driven solutions
+
+EDUCATION
+Bachelor's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.8/4.0
+• Relevant Coursework: Machine Learning, Statistics, Data Mining
+
+SKILLS
+Matplotlib, Seaborn, SQL, Data Visualization, Statistical Analysis, PyTorch, Machine Learning, NumPy, Python, TensorFlow, Scikit-learn
+            ","Matplotlib, Seaborn, SQL, Data Visualization, Statistical Analysis, PyTorch, Machine Learning, NumPy, Python, TensorFlow, Scikit-learn",2,Bachelor's,"VMware, Oracle, Splunk","Boston, MA",2026-02-15
+RES_004,Software Engineer,"
+EXPERIENCE
+Software Engineer | Tech Company | 6 years
+• Developed scalable web applications using Unit Testing, Python, JavaScript
+• Implemented microservices architecture serving 1M+ users
+• Led code reviews and mentored junior developers
+
+EDUCATION
+PhD in Computer Science | University of Technology | 2018-2022
+• GPA: 3.7/4.0
+• Relevant Coursework: Algorithms, Data Structures, Software Engineering
+
+SKILLS
+Unit Testing, Python, JavaScript, Git, System Design, Microservices, Agile, REST APIs, Data Structures, Docker, C++
+            ","Unit Testing, Python, JavaScript, Git, System Design, Microservices, Agile, REST APIs, Data Structures, Docker, C++",6,PhD,Amazon,"New York, NY",2026-02-15
+RES_005,Full Stack Developer,"Experienced Full Stack Developer with 5 years of experience in Python, JavaScript, SQL.","Python, JavaScript, SQL",5,Bachelor's,"Airbnb, IBM","San Francisco, CA",2026-02-15
+RES_006,Data Analyst,"Experienced Data Analyst with 1 years of experience in Python, SQL, JavaScript.","Python, SQL, JavaScript",1,Master's,Intel,"Austin, TX",2026-02-15
+RES_007,Software Engineer,"
+EXPERIENCE
+Software Engineer | Tech Company | 5 years
+• Developed scalable web applications using Algorithms, Unit Testing, Microservices
+• Implemented microservices architecture serving 1M+ users
+• Led code reviews and mentored junior developers
+
+EDUCATION
+PhD in Computer Science | University of Technology | 2018-2022
+• GPA: 3.7/4.0
+• Relevant Coursework: Algorithms, Data Structures, Software Engineering
+
+SKILLS
+Algorithms, Unit Testing, Microservices, REST APIs, Data Structures, Docker, Java, Git, Python, C++, Agile
+            ","Algorithms, Unit Testing, Microservices, REST APIs, Data Structures, Docker, Java, Git, Python, C++, Agile",5,PhD,"Salesforce, Netflix, Adobe","San Francisco, CA",2026-02-15
+RES_008,Backend Developer,"Experienced Backend Developer with 1 years of experience in JavaScript, SQL, Python.","JavaScript, SQL, Python",1,Bachelor's,Netflix,"New York, NY",2026-02-15
+RES_009,Product Manager,"Experienced Product Manager with 3 years of experience in Product Strategy, Scrum, A/B Testing, SQL, Market Research.","Product Strategy, Scrum, A/B Testing, SQL, Market Research, User Research, Roadmapping, User Experience, Agile, Data Analysis, JIRA",3,Master's,"Splunk, Stripe","Boston, MA",2026-02-15
+RES_010,DevOps Engineer,"Experienced DevOps Engineer with 6 years of experience in Terraform, AWS, Bash, Jenkins, Kubernetes.","Terraform, AWS, Bash, Jenkins, Kubernetes, Cloud Computing, Git, Linux, Docker",6,Master's,"IBM, Google, Uber","Boston, MA",2026-02-15
+RES_011,Backend Developer,"Experienced Backend Developer with 2 years of experience in SQL, JavaScript, Python.","SQL, JavaScript, Python",2,Bachelor's,"Stripe, Salesforce, Apple","New York, NY",2026-02-15
+RES_012,Data Science,"
+EXPERIENCE
+Senior Data Scientist | Tech Company | 1 years
+• Developed machine learning models using NumPy, PyTorch, TensorFlow achieving 95% accuracy
+• Led data analysis projects resulting in 25% improvement in business metrics
+• Collaborated with cross-functional teams to implement data-driven solutions
+
+EDUCATION
+Bachelor's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.8/4.0
+• Relevant Coursework: Machine Learning, Statistics, Data Mining
+
+SKILLS
+NumPy, PyTorch, TensorFlow, Jupyter, Machine Learning, Seaborn, R, Data Visualization, SQL, Matplotlib, Python, Statistical Analysis, Pandas
+            ","NumPy, PyTorch, TensorFlow, Jupyter, Machine Learning, Seaborn, R, Data Visualization, SQL, Matplotlib, Python, Statistical Analysis, Pandas",1,Bachelor's,"Shopify, Uber, IBM","Boston, MA",2026-02-15
+RES_013,Full Stack Developer,"Experienced Full Stack Developer with 6 years of experience in JavaScript, SQL, Python.","JavaScript, SQL, Python",6,Bachelor's,Google,"Boston, MA",2026-02-15
+RES_014,DevOps Engineer,"Experienced DevOps Engineer with 5 years of experience in Kubernetes, AWS, Docker, Terraform, Jenkins.","Kubernetes, AWS, Docker, Terraform, Jenkins, Infrastructure as Code, Cloud Computing, Bash, CI/CD, Linux, Git, Python",5,PhD,"Netflix, Oracle, IBM","Seattle, WA",2026-02-15
+RES_015,Software Engineer,"
+EXPERIENCE
+Software Engineer | Tech Company | 6 years
+• Developed scalable web applications using JavaScript, Python, Data Structures
+• Implemented microservices architecture serving 1M+ users
+• Led code reviews and mentored junior developers
+
+EDUCATION
+Bachelor's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.7/4.0
+• Relevant Coursework: Algorithms, Data Structures, Software Engineering
+
+SKILLS
+JavaScript, Python, Data Structures, Unit Testing, Git, Microservices, C++, Agile, Java, Algorithms, System Design, Docker, REST APIs
+            ","JavaScript, Python, Data Structures, Unit Testing, Git, Microservices, C++, Agile, Java, Algorithms, System Design, Docker, REST APIs",6,Bachelor's,"Shopify, Stripe, Oracle","San Francisco, CA",2026-02-15
+RES_016,Frontend Developer,"Experienced Frontend Developer with 7 years of experience in SQL, JavaScript, Python.","SQL, JavaScript, Python",7,Bachelor's,"Adobe, Oracle","San Francisco, CA",2026-02-15
+RES_017,Frontend Developer,"Experienced Frontend Developer with 1 years of experience in JavaScript, Python, SQL.","JavaScript, Python, SQL",1,Bachelor's,"VMware, Apple, Stripe","San Francisco, CA",2026-02-15
+RES_018,Product Manager,"Experienced Product Manager with 7 years of experience in User Experience, User Research, Product Strategy, Roadmapping, Market Research.","User Experience, User Research, Product Strategy, Roadmapping, Market Research, A/B Testing, SQL, Data Analysis, Scrum, JIRA, Agile",7,Bachelor's,"Uber, Amazon","Seattle, WA",2026-02-15
+RES_019,Data Science,"
+EXPERIENCE
+Senior Data Scientist | Tech Company | 2 years
+• Developed machine learning models using Seaborn, Statistical Analysis, Matplotlib achieving 95% accuracy
+• Led data analysis projects resulting in 25% improvement in business metrics
+• Collaborated with cross-functional teams to implement data-driven solutions
+
+EDUCATION
+Bachelor's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.8/4.0
+• Relevant Coursework: Machine Learning, Statistics, Data Mining
+
+SKILLS
+Seaborn, Statistical Analysis, Matplotlib, Python, Scikit-learn, Jupyter, Machine Learning, Pandas, PyTorch, R, TensorFlow
+            ","Seaborn, Statistical Analysis, Matplotlib, Python, Scikit-learn, Jupyter, Machine Learning, Pandas, PyTorch, R, TensorFlow",2,Bachelor's,"Microsoft, Airbnb","Seattle, WA",2026-02-15
+RES_020,Full Stack Developer,"Experienced Full Stack Developer with 7 years of experience in Python, JavaScript, SQL.","Python, JavaScript, SQL",7,Master's,Cisco,"Seattle, WA",2026-02-15
+RES_021,Data Analyst,"Experienced Data Analyst with 7 years of experience in Python, JavaScript, SQL.","Python, JavaScript, SQL",7,PhD,"Adobe, Shopify","Seattle, WA",2026-02-15
+RES_022,DevOps Engineer,"Experienced DevOps Engineer with 4 years of experience in Bash, Infrastructure as Code, Git, Monitoring, Kubernetes.","Bash, Infrastructure as Code, Git, Monitoring, Kubernetes, Linux, CI/CD, Cloud Computing, AWS, Docker, Terraform",4,Bachelor's,Intel,"Seattle, WA",2026-02-15
+RES_023,Data Science,"
+EXPERIENCE
+Senior Data Scientist | Tech Company | 6 years
+• Developed machine learning models using Matplotlib, Jupyter, Seaborn achieving 95% accuracy
+• Led data analysis projects resulting in 25% improvement in business metrics
+• Collaborated with cross-functional teams to implement data-driven solutions
+
+EDUCATION
+Bachelor's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.8/4.0
+• Relevant Coursework: Machine Learning, Statistics, Data Mining
+
+SKILLS
+Matplotlib, Jupyter, Seaborn, Machine Learning, R, PyTorch, NumPy, Python, TensorFlow, SQL, Pandas, Statistical Analysis, Scikit-learn
+            ","Matplotlib, Jupyter, Seaborn, Machine Learning, R, PyTorch, NumPy, Python, TensorFlow, SQL, Pandas, Statistical Analysis, Scikit-learn",6,Bachelor's,"Stripe, Microsoft","Boston, MA",2026-02-15
+RES_024,Software Engineer,"
+EXPERIENCE
+Software Engineer | Tech Company | 1 years
+• Developed scalable web applications using Git, Agile, REST APIs
+• Implemented microservices architecture serving 1M+ users
+• Led code reviews and mentored junior developers
+
+EDUCATION
+Bachelor's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.7/4.0
+• Relevant Coursework: Algorithms, Data Structures, Software Engineering
+
+SKILLS
+Git, Agile, REST APIs, System Design, JavaScript, Microservices, Unit Testing, Algorithms, C++, Data Structures, Python, Java, Docker
+            ","Git, Agile, REST APIs, System Design, JavaScript, Microservices, Unit Testing, Algorithms, C++, Data Structures, Python, Java, Docker",1,Bachelor's,VMware,"Seattle, WA",2026-02-15
+RES_025,Backend Developer,"Experienced Backend Developer with 3 years of experience in SQL, JavaScript, Python.","SQL, JavaScript, Python",3,PhD,"Google, Shopify","Boston, MA",2026-02-15
+RES_026,Data Science,"
+EXPERIENCE
+Senior Data Scientist | Tech Company | 6 years
+• Developed machine learning models using Statistical Analysis, Scikit-learn, TensorFlow achieving 95% accuracy
+• Led data analysis projects resulting in 25% improvement in business metrics
+• Collaborated with cross-functional teams to implement data-driven solutions
+
+EDUCATION
+Bachelor's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.8/4.0
+• Relevant Coursework: Machine Learning, Statistics, Data Mining
+
+SKILLS
+Statistical Analysis, Scikit-learn, TensorFlow, PyTorch, Machine Learning, Python, Data Visualization, Pandas
+            ","Statistical Analysis, Scikit-learn, TensorFlow, PyTorch, Machine Learning, Python, Data Visualization, Pandas",6,Bachelor's,Netflix,"New York, NY",2026-02-15
+RES_027,Software Engineer,"
+EXPERIENCE
+Software Engineer | Tech Company | 6 years
+• Developed scalable web applications using Agile, Git, Docker
+• Implemented microservices architecture serving 1M+ users
+• Led code reviews and mentored junior developers
+
+EDUCATION
+Bachelor's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.7/4.0
+• Relevant Coursework: Algorithms, Data Structures, Software Engineering
+
+SKILLS
+Agile, Git, Docker, Microservices, Algorithms, System Design, REST APIs, Data Structures, Unit Testing, Python, Java, C++, JavaScript
+            ","Agile, Git, Docker, Microservices, Algorithms, System Design, REST APIs, Data Structures, Unit Testing, Python, Java, C++, JavaScript",6,Bachelor's,"Amazon, Airbnb","Seattle, WA",2026-02-15
+RES_028,Full Stack Developer,"Experienced Full Stack Developer with 5 years of experience in SQL, Python, JavaScript.","SQL, Python, JavaScript",5,Bachelor's,Uber,"San Francisco, CA",2026-02-15
+RES_029,Backend Developer,"Experienced Backend Developer with 6 years of experience in JavaScript, Python, SQL.","JavaScript, Python, SQL",6,Bachelor's,"IBM, Uber, VMware","Boston, MA",2026-02-15
+RES_030,Machine Learning Engineer,"Experienced Machine Learning Engineer with 2 years of experience in Python, SQL, JavaScript.","Python, SQL, JavaScript",2,Master's,"Netflix, Adobe, Meta","Austin, TX",2026-02-15
+RES_031,UX Designer,"Experienced UX Designer with 4 years of experience in User Research, Design Systems, User Testing, Visual Design, Adobe XD.","User Research, Design Systems, User Testing, Visual Design, Adobe XD, Information Architecture, Sketch, Wireframing, Figma, Accessibility, Prototyping",4,Bachelor's,Google,"Austin, TX",2026-02-15
+RES_032,Data Analyst,"Experienced Data Analyst with 7 years of experience in SQL, JavaScript, Python.","SQL, JavaScript, Python",7,PhD,Microsoft,"San Francisco, CA",2026-02-15
+RES_033,Machine Learning Engineer,"Experienced Machine Learning Engineer with 3 years of experience in JavaScript, SQL, Python.","JavaScript, SQL, Python",3,Bachelor's,Google,"San Francisco, CA",2026-02-15
+RES_034,DevOps Engineer,"Experienced DevOps Engineer with 1 years of experience in AWS, Cloud Computing, Docker, Infrastructure as Code, Monitoring.","AWS, Cloud Computing, Docker, Infrastructure as Code, Monitoring, Git, Bash, Kubernetes, Python, Jenkins",1,Master's,"Airbnb, VMware","Seattle, WA",2026-02-15
+RES_035,Data Science,"
+EXPERIENCE
+Senior Data Scientist | Tech Company | 7 years
+• Developed machine learning models using Scikit-learn, Machine Learning, Jupyter achieving 95% accuracy
+• Led data analysis projects resulting in 25% improvement in business metrics
+• Collaborated with cross-functional teams to implement data-driven solutions
+
+EDUCATION
+Bachelor's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.8/4.0
+• Relevant Coursework: Machine Learning, Statistics, Data Mining
+
+SKILLS
+Scikit-learn, Machine Learning, Jupyter, Matplotlib, Statistical Analysis, SQL, R, Python, Pandas
+            ","Scikit-learn, Machine Learning, Jupyter, Matplotlib, Statistical Analysis, SQL, R, Python, Pandas",7,Bachelor's,Shopify,"New York, NY",2026-02-15
+RES_036,Software Engineer,"
+EXPERIENCE
+Software Engineer | Tech Company | 4 years
+• Developed scalable web applications using JavaScript, Python, Java
+• Implemented microservices architecture serving 1M+ users
+• Led code reviews and mentored junior developers
+
+EDUCATION
+Master's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.7/4.0
+• Relevant Coursework: Algorithms, Data Structures, Software Engineering
+
+SKILLS
+JavaScript, Python, Java, REST APIs, Git, Microservices, Docker, Unit Testing, Agile, Data Structures, Algorithms
+            ","JavaScript, Python, Java, REST APIs, Git, Microservices, Docker, Unit Testing, Agile, Data Structures, Algorithms",4,Master's,"Shopify, Microsoft, Splunk","Seattle, WA",2026-02-15
+RES_037,Machine Learning Engineer,"Experienced Machine Learning Engineer with 1 years of experience in SQL, JavaScript, Python.","SQL, JavaScript, Python",1,Bachelor's,"Cisco, Shopify","Seattle, WA",2026-02-15
+RES_038,Machine Learning Engineer,"Experienced Machine Learning Engineer with 4 years of experience in SQL, JavaScript, Python.","SQL, JavaScript, Python",4,Bachelor's,"Uber, Stripe","Seattle, WA",2026-02-15
+RES_039,Full Stack Developer,"Experienced Full Stack Developer with 7 years of experience in JavaScript, SQL, Python.","JavaScript, SQL, Python",7,Master's,Apple,"New York, NY",2026-02-15
+RES_040,Backend Developer,"Experienced Backend Developer with 7 years of experience in JavaScript, Python, SQL.","JavaScript, Python, SQL",7,Bachelor's,"Google, Cisco","San Francisco, CA",2026-02-15
+RES_041,UX Designer,"Experienced UX Designer with 7 years of experience in Wireframing, Accessibility, Design Systems, Sketch, User Research.","Wireframing, Accessibility, Design Systems, Sketch, User Research, Visual Design, Prototyping, Adobe XD, Figma, User Testing, Information Architecture",7,Bachelor's,"Cisco, Oracle","San Francisco, CA",2026-02-15
+RES_042,DevOps Engineer,"Experienced DevOps Engineer with 6 years of experience in AWS, Kubernetes, Cloud Computing, Git, Jenkins.","AWS, Kubernetes, Cloud Computing, Git, Jenkins, Monitoring, Python, Linux, Terraform, Infrastructure as Code, Docker",6,PhD,"Netflix, Intel","Austin, TX",2026-02-15
+RES_043,Data Analyst,"Experienced Data Analyst with 5 years of experience in JavaScript, Python, SQL.","JavaScript, Python, SQL",5,Bachelor's,"Google, Adobe","Austin, TX",2026-02-15
+RES_044,Data Analyst,"Experienced Data Analyst with 6 years of experience in Python, SQL, JavaScript.","Python, SQL, JavaScript",6,Bachelor's,"Meta, Salesforce","New York, NY",2026-02-15
+RES_045,Software Engineer,"
+EXPERIENCE
+Software Engineer | Tech Company | 3 years
+• Developed scalable web applications using C++, Data Structures, Algorithms
+• Implemented microservices architecture serving 1M+ users
+• Led code reviews and mentored junior developers
+
+EDUCATION
+Master's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.7/4.0
+• Relevant Coursework: Algorithms, Data Structures, Software Engineering
+
+SKILLS
+C++, Data Structures, Algorithms, REST APIs, Microservices, Agile, System Design, Git
+            ","C++, Data Structures, Algorithms, REST APIs, Microservices, Agile, System Design, Git",3,Master's,"Cisco, Amazon, Meta","San Francisco, CA",2026-02-15
+RES_046,Data Science,"
+EXPERIENCE
+Senior Data Scientist | Tech Company | 6 years
+• Developed machine learning models using Python, Matplotlib, NumPy achieving 95% accuracy
+• Led data analysis projects resulting in 25% improvement in business metrics
+• Collaborated with cross-functional teams to implement data-driven solutions
+
+EDUCATION
+Master's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.8/4.0
+• Relevant Coursework: Machine Learning, Statistics, Data Mining
+
+SKILLS
+Python, Matplotlib, NumPy, Machine Learning, Scikit-learn, R, Statistical Analysis, Pandas, TensorFlow, Jupyter, PyTorch, SQL, Data Visualization
+            ","Python, Matplotlib, NumPy, Machine Learning, Scikit-learn, R, Statistical Analysis, Pandas, TensorFlow, Jupyter, PyTorch, SQL, Data Visualization",6,Master's,Meta,"Boston, MA",2026-02-15
+RES_047,Full Stack Developer,"Experienced Full Stack Developer with 4 years of experience in Python, SQL, JavaScript.","Python, SQL, JavaScript",4,Bachelor's,"Stripe, Google","Austin, TX",2026-02-15
+RES_048,Data Science,"
+EXPERIENCE
+Senior Data Scientist | Tech Company | 6 years
+• Developed machine learning models using Jupyter, Python, TensorFlow achieving 95% accuracy
+• Led data analysis projects resulting in 25% improvement in business metrics
+• Collaborated with cross-functional teams to implement data-driven solutions
+
+EDUCATION
+Master's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.8/4.0
+• Relevant Coursework: Machine Learning, Statistics, Data Mining
+
+SKILLS
+Jupyter, Python, TensorFlow, SQL, Pandas, NumPy, PyTorch, Data Visualization, R, Statistical Analysis
+            ","Jupyter, Python, TensorFlow, SQL, Pandas, NumPy, PyTorch, Data Visualization, R, Statistical Analysis",6,Master's,"Stripe, Uber, Salesforce","Seattle, WA",2026-02-15
+RES_049,Full Stack Developer,"Experienced Full Stack Developer with 2 years of experience in SQL, Python, JavaScript.","SQL, Python, JavaScript",2,Bachelor's,"Cisco, Adobe, Netflix","Seattle, WA",2026-02-15
+RES_050,Software Engineer,"
+EXPERIENCE
+Software Engineer | Tech Company | 3 years
+• Developed scalable web applications using System Design, Agile, Algorithms
+• Implemented microservices architecture serving 1M+ users
+• Led code reviews and mentored junior developers
+
+EDUCATION
+Bachelor's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.7/4.0
+• Relevant Coursework: Algorithms, Data Structures, Software Engineering
+
+SKILLS
+System Design, Agile, Algorithms, Microservices, REST APIs, Java, Git, Docker, JavaScript, Python
+            ","System Design, Agile, Algorithms, Microservices, REST APIs, Java, Git, Docker, JavaScript, Python",3,Bachelor's,Cisco,"New York, NY",2026-02-15
+RES_051,Product Manager,"Experienced Product Manager with 3 years of experience in User Research, A/B Testing, Product Strategy, Scrum, JIRA.","User Research, A/B Testing, Product Strategy, Scrum, JIRA, Market Research, Data Analysis, User Experience, Agile",3,Bachelor's,"VMware, Apple","Austin, TX",2026-02-15
+RES_052,UX Designer,"Experienced UX Designer with 7 years of experience in Prototyping, Information Architecture, Visual Design, User Testing, Sketch.","Prototyping, Information Architecture, Visual Design, User Testing, Sketch, Wireframing, Adobe XD, Figma, User Research, Design Systems, Accessibility",7,Bachelor's,"Amazon, Shopify","San Francisco, CA",2026-02-15
+RES_053,Machine Learning Engineer,"Experienced Machine Learning Engineer with 7 years of experience in JavaScript, Python, SQL.","JavaScript, Python, SQL",7,Bachelor's,Apple,"San Francisco, CA",2026-02-15
+RES_054,Full Stack Developer,"Experienced Full Stack Developer with 6 years of experience in Python, SQL, JavaScript.","Python, SQL, JavaScript",6,Master's,Airbnb,"Austin, TX",2026-02-15
+RES_055,UX Designer,"Experienced UX Designer with 1 years of experience in Prototyping, Design Systems, Accessibility, User Research, Sketch.","Prototyping, Design Systems, Accessibility, User Research, Sketch, Visual Design, User Testing, Adobe XD, Wireframing",1,Bachelor's,"Oracle, Stripe, Airbnb","Austin, TX",2026-02-15
+RES_056,Data Analyst,"Experienced Data Analyst with 6 years of experience in JavaScript, SQL, Python.","JavaScript, SQL, Python",6,Bachelor's,"Intel, VMware","San Francisco, CA",2026-02-15
+RES_057,Data Science,"
+EXPERIENCE
+Senior Data Scientist | Tech Company | 6 years
+• Developed machine learning models using Seaborn, Data Visualization, PyTorch achieving 95% accuracy
+• Led data analysis projects resulting in 25% improvement in business metrics
+• Collaborated with cross-functional teams to implement data-driven solutions
+
+EDUCATION
+Bachelor's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.8/4.0
+• Relevant Coursework: Machine Learning, Statistics, Data Mining
+
+SKILLS
+Seaborn, Data Visualization, PyTorch, Statistical Analysis, NumPy, Matplotlib, Scikit-learn, R, TensorFlow, Pandas, Machine Learning, Python
+            ","Seaborn, Data Visualization, PyTorch, Statistical Analysis, NumPy, Matplotlib, Scikit-learn, R, TensorFlow, Pandas, Machine Learning, Python",6,Bachelor's,"Airbnb, IBM","New York, NY",2026-02-15
+RES_058,Backend Developer,"Experienced Backend Developer with 2 years of experience in JavaScript, Python, SQL.","JavaScript, Python, SQL",2,Bachelor's,Adobe,"New York, NY",2026-02-15
+RES_059,Software Engineer,"
+EXPERIENCE
+Software Engineer | Tech Company | 1 years
+• Developed scalable web applications using Algorithms, Docker, Agile
+• Implemented microservices architecture serving 1M+ users
+• Led code reviews and mentored junior developers
+
+EDUCATION
+Master's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.7/4.0
+• Relevant Coursework: Algorithms, Data Structures, Software Engineering
+
+SKILLS
+Algorithms, Docker, Agile, Git, C++, Microservices, Unit Testing, Python, Java
+            ","Algorithms, Docker, Agile, Git, C++, Microservices, Unit Testing, Python, Java",1,Master's,"Meta, Airbnb, Cisco","Boston, MA",2026-02-15
+RES_060,DevOps Engineer,"Experienced DevOps Engineer with 2 years of experience in Cloud Computing, Docker, Jenkins, Python, Git.","Cloud Computing, Docker, Jenkins, Python, Git, AWS, Bash, Monitoring, Linux, Infrastructure as Code, CI/CD, Kubernetes, Terraform",2,Bachelor's,"Meta, Microsoft, Adobe","New York, NY",2026-02-15
+RES_061,Frontend Developer,"Experienced Frontend Developer with 7 years of experience in SQL, Python, JavaScript.","SQL, Python, JavaScript",7,Bachelor's,Airbnb,"Seattle, WA",2026-02-15
+RES_062,Frontend Developer,"Experienced Frontend Developer with 7 years of experience in SQL, Python, JavaScript.","SQL, Python, JavaScript",7,Bachelor's,"Shopify, Amazon, Meta","Austin, TX",2026-02-15
+RES_063,Data Analyst,"Experienced Data Analyst with 3 years of experience in Python, SQL, JavaScript.","Python, SQL, JavaScript",3,Master's,Splunk,"San Francisco, CA",2026-02-15
+RES_064,Backend Developer,"Experienced Backend Developer with 3 years of experience in Python, JavaScript, SQL.","Python, JavaScript, SQL",3,PhD,"Amazon, Splunk, Intel","Seattle, WA",2026-02-15
+RES_065,Data Analyst,"Experienced Data Analyst with 1 years of experience in SQL, Python, JavaScript.","SQL, Python, JavaScript",1,Bachelor's,"Apple, Airbnb","Boston, MA",2026-02-15
+RES_066,Data Analyst,"Experienced Data Analyst with 3 years of experience in JavaScript, SQL, Python.","JavaScript, SQL, Python",3,Master's,"Shopify, Stripe, Google","Seattle, WA",2026-02-15
+RES_067,Product Manager,"Experienced Product Manager with 3 years of experience in Product Strategy, SQL, A/B Testing, User Research, User Experience.","Product Strategy, SQL, A/B Testing, User Research, User Experience, Market Research, Agile, JIRA, Data Analysis, Scrum, Roadmapping",3,PhD,Salesforce,"Austin, TX",2026-02-15
+RES_068,Data Science,"
+EXPERIENCE
+Senior Data Scientist | Tech Company | 6 years
+• Developed machine learning models using R, Machine Learning, Pandas achieving 95% accuracy
+• Led data analysis projects resulting in 25% improvement in business metrics
+• Collaborated with cross-functional teams to implement data-driven solutions
+
+EDUCATION
+Master's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.8/4.0
+• Relevant Coursework: Machine Learning, Statistics, Data Mining
+
+SKILLS
+R, Machine Learning, Pandas, Data Visualization, TensorFlow, Scikit-learn, Jupyter, NumPy, Seaborn, Statistical Analysis
+            ","R, Machine Learning, Pandas, Data Visualization, TensorFlow, Scikit-learn, Jupyter, NumPy, Seaborn, Statistical Analysis",6,Master's,"Meta, Amazon, Google","Seattle, WA",2026-02-15
+RES_069,UX Designer,"Experienced UX Designer with 2 years of experience in Sketch, Adobe XD, Figma, Visual Design, User Research.","Sketch, Adobe XD, Figma, Visual Design, User Research, Prototyping, Accessibility, User Testing, Wireframing, Information Architecture",2,Bachelor's,"Adobe, IBM, Cisco","New York, NY",2026-02-15
+RES_070,Full Stack Developer,"Experienced Full Stack Developer with 7 years of experience in JavaScript, SQL, Python.","JavaScript, SQL, Python",7,Master's,"IBM, Google, Microsoft","Boston, MA",2026-02-15
+RES_071,Product Manager,"Experienced Product Manager with 5 years of experience in Data Analysis, A/B Testing, User Experience, User Research, SQL.","Data Analysis, A/B Testing, User Experience, User Research, SQL, Product Strategy, Agile, Scrum, JIRA, Roadmapping, Market Research",5,PhD,Cisco,"Austin, TX",2026-02-15
+RES_072,Data Science,"
+EXPERIENCE
+Senior Data Scientist | Tech Company | 1 years
+• Developed machine learning models using Statistical Analysis, R, Matplotlib achieving 95% accuracy
+• Led data analysis projects resulting in 25% improvement in business metrics
+• Collaborated with cross-functional teams to implement data-driven solutions
+
+EDUCATION
+Bachelor's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.8/4.0
+• Relevant Coursework: Machine Learning, Statistics, Data Mining
+
+SKILLS
+Statistical Analysis, R, Matplotlib, PyTorch, Data Visualization, Machine Learning, Scikit-learn, TensorFlow, NumPy, Seaborn, Jupyter, Pandas
+            ","Statistical Analysis, R, Matplotlib, PyTorch, Data Visualization, Machine Learning, Scikit-learn, TensorFlow, NumPy, Seaborn, Jupyter, Pandas",1,Bachelor's,"IBM, Shopify, Cisco","Boston, MA",2026-02-15
+RES_073,Full Stack Developer,"Experienced Full Stack Developer with 5 years of experience in SQL, Python, JavaScript.","SQL, Python, JavaScript",5,Bachelor's,VMware,"New York, NY",2026-02-15
+RES_074,UX Designer,"Experienced UX Designer with 7 years of experience in Sketch, Adobe XD, Prototyping, Visual Design, Wireframing.","Sketch, Adobe XD, Prototyping, Visual Design, Wireframing, Accessibility, Figma, Information Architecture, User Testing",7,Bachelor's,Splunk,"Boston, MA",2026-02-15
+RES_075,Full Stack Developer,"Experienced Full Stack Developer with 1 years of experience in JavaScript, Python, SQL.","JavaScript, Python, SQL",1,Bachelor's,"Microsoft, Meta","New York, NY",2026-02-15
+RES_076,DevOps Engineer,"Experienced DevOps Engineer with 2 years of experience in Kubernetes, Docker, Terraform, CI/CD, Python.","Kubernetes, Docker, Terraform, CI/CD, Python, Linux, Bash, Jenkins, AWS, Infrastructure as Code, Git, Cloud Computing, Monitoring",2,Bachelor's,"Oracle, Uber","Austin, TX",2026-02-15
+RES_077,UX Designer,"Experienced UX Designer with 7 years of experience in Adobe XD, Accessibility, User Research, Visual Design, Sketch.","Adobe XD, Accessibility, User Research, Visual Design, Sketch, Design Systems, Prototyping, User Testing, Information Architecture, Figma, Wireframing",7,Master's,"Adobe, Splunk, IBM","New York, NY",2026-02-15
+RES_078,UX Designer,"Experienced UX Designer with 5 years of experience in Accessibility, Visual Design, Wireframing, User Testing, Information Architecture.","Accessibility, Visual Design, Wireframing, User Testing, Information Architecture, Figma, Sketch, Design Systems, Adobe XD, User Research, Prototyping",5,Bachelor's,"VMware, IBM","Seattle, WA",2026-02-15
+RES_079,Backend Developer,"Experienced Backend Developer with 3 years of experience in SQL, JavaScript, Python.","SQL, JavaScript, Python",3,Bachelor's,"Cisco, Amazon","Boston, MA",2026-02-15
+RES_080,UX Designer,"Experienced UX Designer with 7 years of experience in Adobe XD, Sketch, Figma, Visual Design, User Testing.","Adobe XD, Sketch, Figma, Visual Design, User Testing, User Research, Prototyping, Wireframing",7,Bachelor's,"Shopify, Apple, Intel","Boston, MA",2026-02-15
+RES_081,Product Manager,"Experienced Product Manager with 2 years of experience in Scrum, Product Strategy, Market Research, User Research, User Experience.","Scrum, Product Strategy, Market Research, User Research, User Experience, A/B Testing, Data Analysis, Agile",2,Bachelor's,"Salesforce, Airbnb","Austin, TX",2026-02-15
+RES_082,DevOps Engineer,"Experienced DevOps Engineer with 7 years of experience in Kubernetes, Linux, Terraform, Monitoring, Bash.","Kubernetes, Linux, Terraform, Monitoring, Bash, CI/CD, Infrastructure as Code, Docker, Jenkins",7,Bachelor's,"Intel, Apple, Netflix","Boston, MA",2026-02-15
+RES_083,Data Analyst,"Experienced Data Analyst with 4 years of experience in SQL, JavaScript, Python.","SQL, JavaScript, Python",4,Bachelor's,"Amazon, Cisco","Austin, TX",2026-02-15
+RES_084,Data Analyst,"Experienced Data Analyst with 3 years of experience in Python, JavaScript, SQL.","Python, JavaScript, SQL",3,Bachelor's,"Adobe, IBM, Airbnb","San Francisco, CA",2026-02-15
+RES_085,Data Analyst,"Experienced Data Analyst with 7 years of experience in Python, JavaScript, SQL.","Python, JavaScript, SQL",7,Master's,"Uber, Microsoft","New York, NY",2026-02-15
+RES_086,Product Manager,"Experienced Product Manager with 3 years of experience in Market Research, User Research, SQL, Data Analysis, Scrum.","Market Research, User Research, SQL, Data Analysis, Scrum, JIRA, User Experience, Roadmapping, Agile, Product Strategy, A/B Testing",3,Master's,"Google, Cisco","Austin, TX",2026-02-15
+RES_087,Data Analyst,"Experienced Data Analyst with 6 years of experience in JavaScript, SQL, Python.","JavaScript, SQL, Python",6,Master's,"Airbnb, Adobe, IBM","Boston, MA",2026-02-15
+RES_088,Data Science,"
+EXPERIENCE
+Senior Data Scientist | Tech Company | 6 years
+• Developed machine learning models using Jupyter, Data Visualization, NumPy achieving 95% accuracy
+• Led data analysis projects resulting in 25% improvement in business metrics
+• Collaborated with cross-functional teams to implement data-driven solutions
+
+EDUCATION
+Bachelor's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.8/4.0
+• Relevant Coursework: Machine Learning, Statistics, Data Mining
+
+SKILLS
+Jupyter, Data Visualization, NumPy, R, PyTorch, SQL, Scikit-learn, Machine Learning, Matplotlib, Seaborn, Pandas, Python, TensorFlow, Statistical Analysis
+            ","Jupyter, Data Visualization, NumPy, R, PyTorch, SQL, Scikit-learn, Machine Learning, Matplotlib, Seaborn, Pandas, Python, TensorFlow, Statistical Analysis",6,Bachelor's,"Adobe, IBM","Boston, MA",2026-02-15
+RES_089,UX Designer,"Experienced UX Designer with 2 years of experience in User Testing, Visual Design, Wireframing, Accessibility, User Research.","User Testing, Visual Design, Wireframing, Accessibility, User Research, Design Systems, Sketch, Adobe XD, Prototyping, Figma, Information Architecture",2,Master's,"Apple, Splunk","Seattle, WA",2026-02-15
+RES_090,Product Manager,"Experienced Product Manager with 5 years of experience in User Research, Scrum, Product Strategy, Data Analysis, Market Research.","User Research, Scrum, Product Strategy, Data Analysis, Market Research, A/B Testing, Roadmapping, User Experience, Agile, SQL, JIRA",5,Bachelor's,"Amazon, Stripe","Seattle, WA",2026-02-15
+RES_091,Frontend Developer,"Experienced Frontend Developer with 4 years of experience in JavaScript, Python, SQL.","JavaScript, Python, SQL",4,Bachelor's,"Google, Adobe","Austin, TX",2026-02-15
+RES_092,Data Science,"
+EXPERIENCE
+Senior Data Scientist | Tech Company | 7 years
+• Developed machine learning models using R, Machine Learning, SQL achieving 95% accuracy
+• Led data analysis projects resulting in 25% improvement in business metrics
+• Collaborated with cross-functional teams to implement data-driven solutions
+
+EDUCATION
+Bachelor's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.8/4.0
+• Relevant Coursework: Machine Learning, Statistics, Data Mining
+
+SKILLS
+R, Machine Learning, SQL, Data Visualization, TensorFlow, Jupyter, NumPy, Python, Scikit-learn, Pandas, Statistical Analysis, Matplotlib
+            ","R, Machine Learning, SQL, Data Visualization, TensorFlow, Jupyter, NumPy, Python, Scikit-learn, Pandas, Statistical Analysis, Matplotlib",7,Bachelor's,"Microsoft, Salesforce, Meta","Boston, MA",2026-02-15
+RES_093,Frontend Developer,"Experienced Frontend Developer with 2 years of experience in JavaScript, Python, SQL.","JavaScript, Python, SQL",2,Master's,IBM,"Seattle, WA",2026-02-15
+RES_094,Product Manager,"Experienced Product Manager with 3 years of experience in Data Analysis, JIRA, Product Strategy, User Research, User Experience.","Data Analysis, JIRA, Product Strategy, User Research, User Experience, Scrum, A/B Testing, Agile",3,Bachelor's,Microsoft,"Austin, TX",2026-02-15
+RES_095,Frontend Developer,"Experienced Frontend Developer with 5 years of experience in Python, SQL, JavaScript.","Python, SQL, JavaScript",5,Bachelor's,"VMware, Intel, Amazon","Austin, TX",2026-02-15
+RES_096,Machine Learning Engineer,"Experienced Machine Learning Engineer with 2 years of experience in SQL, Python, JavaScript.","SQL, Python, JavaScript",2,Bachelor's,"Netflix, Meta, Shopify","New York, NY",2026-02-15
+RES_097,Software Engineer,"
+EXPERIENCE
+Software Engineer | Tech Company | 5 years
+• Developed scalable web applications using Java, Python, Data Structures
+• Implemented microservices architecture serving 1M+ users
+• Led code reviews and mentored junior developers
+
+EDUCATION
+Bachelor's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.7/4.0
+• Relevant Coursework: Algorithms, Data Structures, Software Engineering
+
+SKILLS
+Java, Python, Data Structures, Microservices, Algorithms, System Design, REST APIs, JavaScript, Unit Testing, Agile, Git, Docker, C++
+            ","Java, Python, Data Structures, Microservices, Algorithms, System Design, REST APIs, JavaScript, Unit Testing, Agile, Git, Docker, C++",5,Bachelor's,"IBM, VMware","Austin, TX",2026-02-15
+RES_098,Data Analyst,"Experienced Data Analyst with 4 years of experience in SQL, Python, JavaScript.","SQL, Python, JavaScript",4,Master's,Uber,"Austin, TX",2026-02-15
+RES_099,Data Science,"
+EXPERIENCE
+Senior Data Scientist | Tech Company | 1 years
+• Developed machine learning models using TensorFlow, Statistical Analysis, NumPy achieving 95% accuracy
+• Led data analysis projects resulting in 25% improvement in business metrics
+• Collaborated with cross-functional teams to implement data-driven solutions
+
+EDUCATION
+Bachelor's in Computer Science | University of Technology | 2018-2022
+• GPA: 3.8/4.0
+• Relevant Coursework: Machine Learning, Statistics, Data Mining
+
+SKILLS
+TensorFlow, Statistical Analysis, NumPy, PyTorch, Scikit-learn, Jupyter, Machine Learning, Python, R, Pandas, Matplotlib, SQL, Data Visualization, Seaborn
+            ","TensorFlow, Statistical Analysis, NumPy, PyTorch, Scikit-learn, Jupyter, Machine Learning, Python, R, Pandas, Matplotlib, SQL, Data Visualization, Seaborn",1,Bachelor's,"Shopify, Netflix, Salesforce","Boston, MA",2026-02-15

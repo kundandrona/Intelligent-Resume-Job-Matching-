@@ -1,0 +1,1652 @@
+[
+  {
+    "id": "real_job_1",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp 1",
+    "description": "We are looking for a talented Senior Software Engineer to join our growing team. You will be responsible for designing, developing, and maintaining scalable web applications using modern technologies.",
+    "requirements": [
+      "5+ years of experience in software development",
+      "Strong proficiency in Python, JavaScript, and React",
+      "Experience with cloud platforms (AWS, Azure, or GCP)",
+      "Knowledge of microservices architecture",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Node.js and MongoDB",
+      "Familiarity with Docker and Kubernetes",
+      "Understanding of CI/CD pipelines",
+      "Strong problem-solving and communication skills"
+    ],
+    "skills_required": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "experience_required": 5,
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "salary_range": "$120K - $180K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_2",
+    "title": "Data Scientist",
+    "company": "DataTech Solutions 2",
+    "description": "Join our data science team to build machine learning models and drive data-driven decisions. You will work on complex problems and develop innovative solutions.",
+    "requirements": [
+      "3+ years of experience in data science or machine learning",
+      "Strong programming skills in Python",
+      "Experience with TensorFlow, PyTorch, or scikit-learn",
+      "Knowledge of SQL and data manipulation",
+      "Master's degree in Data Science, Statistics, or related field"
+    ],
+    "qualifications": [
+      "Experience with big data technologies (Spark, Hadoop)",
+      "Familiarity with cloud platforms (AWS, GCP)",
+      "Strong statistical analysis skills",
+      "Experience with A/B testing and experimentation"
+    ],
+    "skills_required": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "experience_required": 3,
+    "location": "New York, NY",
+    "job_type": "Full-time",
+    "salary_range": "$100K - $150K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_3",
+    "title": "DevOps Engineer",
+    "company": "CloudFirst Inc 3",
+    "description": "We are seeking a DevOps Engineer to help us build and maintain our cloud infrastructure. You will be responsible for automation, monitoring, and ensuring system reliability.",
+    "requirements": [
+      "4+ years of experience in DevOps or SRE",
+      "Strong knowledge of AWS, Docker, and Kubernetes",
+      "Experience with CI/CD pipelines and automation",
+      "Proficiency in Python, Bash, and Linux",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Terraform and Infrastructure as Code",
+      "Knowledge of monitoring tools (Prometheus, Grafana)",
+      "Understanding of security best practices",
+      "Experience with microservices architecture"
+    ],
+    "skills_required": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Python",
+      "Bash"
+    ],
+    "experience_required": 4,
+    "location": "Austin, TX",
+    "job_type": "Full-time",
+    "salary_range": "$110K - $160K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_4",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp 4",
+    "description": "We are looking for a talented Senior Software Engineer to join our growing team. You will be responsible for designing, developing, and maintaining scalable web applications using modern technologies.",
+    "requirements": [
+      "5+ years of experience in software development",
+      "Strong proficiency in Python, JavaScript, and React",
+      "Experience with cloud platforms (AWS, Azure, or GCP)",
+      "Knowledge of microservices architecture",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Node.js and MongoDB",
+      "Familiarity with Docker and Kubernetes",
+      "Understanding of CI/CD pipelines",
+      "Strong problem-solving and communication skills"
+    ],
+    "skills_required": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "experience_required": 5,
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "salary_range": "$120K - $180K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_5",
+    "title": "Data Scientist",
+    "company": "DataTech Solutions 5",
+    "description": "Join our data science team to build machine learning models and drive data-driven decisions. You will work on complex problems and develop innovative solutions.",
+    "requirements": [
+      "3+ years of experience in data science or machine learning",
+      "Strong programming skills in Python",
+      "Experience with TensorFlow, PyTorch, or scikit-learn",
+      "Knowledge of SQL and data manipulation",
+      "Master's degree in Data Science, Statistics, or related field"
+    ],
+    "qualifications": [
+      "Experience with big data technologies (Spark, Hadoop)",
+      "Familiarity with cloud platforms (AWS, GCP)",
+      "Strong statistical analysis skills",
+      "Experience with A/B testing and experimentation"
+    ],
+    "skills_required": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "experience_required": 3,
+    "location": "New York, NY",
+    "job_type": "Full-time",
+    "salary_range": "$100K - $150K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_6",
+    "title": "DevOps Engineer",
+    "company": "CloudFirst Inc 6",
+    "description": "We are seeking a DevOps Engineer to help us build and maintain our cloud infrastructure. You will be responsible for automation, monitoring, and ensuring system reliability.",
+    "requirements": [
+      "4+ years of experience in DevOps or SRE",
+      "Strong knowledge of AWS, Docker, and Kubernetes",
+      "Experience with CI/CD pipelines and automation",
+      "Proficiency in Python, Bash, and Linux",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Terraform and Infrastructure as Code",
+      "Knowledge of monitoring tools (Prometheus, Grafana)",
+      "Understanding of security best practices",
+      "Experience with microservices architecture"
+    ],
+    "skills_required": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Python",
+      "Bash"
+    ],
+    "experience_required": 4,
+    "location": "Austin, TX",
+    "job_type": "Full-time",
+    "salary_range": "$110K - $160K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_7",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp 7",
+    "description": "We are looking for a talented Senior Software Engineer to join our growing team. You will be responsible for designing, developing, and maintaining scalable web applications using modern technologies.",
+    "requirements": [
+      "5+ years of experience in software development",
+      "Strong proficiency in Python, JavaScript, and React",
+      "Experience with cloud platforms (AWS, Azure, or GCP)",
+      "Knowledge of microservices architecture",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Node.js and MongoDB",
+      "Familiarity with Docker and Kubernetes",
+      "Understanding of CI/CD pipelines",
+      "Strong problem-solving and communication skills"
+    ],
+    "skills_required": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "experience_required": 5,
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "salary_range": "$120K - $180K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_8",
+    "title": "Data Scientist",
+    "company": "DataTech Solutions 8",
+    "description": "Join our data science team to build machine learning models and drive data-driven decisions. You will work on complex problems and develop innovative solutions.",
+    "requirements": [
+      "3+ years of experience in data science or machine learning",
+      "Strong programming skills in Python",
+      "Experience with TensorFlow, PyTorch, or scikit-learn",
+      "Knowledge of SQL and data manipulation",
+      "Master's degree in Data Science, Statistics, or related field"
+    ],
+    "qualifications": [
+      "Experience with big data technologies (Spark, Hadoop)",
+      "Familiarity with cloud platforms (AWS, GCP)",
+      "Strong statistical analysis skills",
+      "Experience with A/B testing and experimentation"
+    ],
+    "skills_required": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "experience_required": 3,
+    "location": "New York, NY",
+    "job_type": "Full-time",
+    "salary_range": "$100K - $150K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_9",
+    "title": "DevOps Engineer",
+    "company": "CloudFirst Inc 9",
+    "description": "We are seeking a DevOps Engineer to help us build and maintain our cloud infrastructure. You will be responsible for automation, monitoring, and ensuring system reliability.",
+    "requirements": [
+      "4+ years of experience in DevOps or SRE",
+      "Strong knowledge of AWS, Docker, and Kubernetes",
+      "Experience with CI/CD pipelines and automation",
+      "Proficiency in Python, Bash, and Linux",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Terraform and Infrastructure as Code",
+      "Knowledge of monitoring tools (Prometheus, Grafana)",
+      "Understanding of security best practices",
+      "Experience with microservices architecture"
+    ],
+    "skills_required": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Python",
+      "Bash"
+    ],
+    "experience_required": 4,
+    "location": "Austin, TX",
+    "job_type": "Full-time",
+    "salary_range": "$110K - $160K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_10",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp 10",
+    "description": "We are looking for a talented Senior Software Engineer to join our growing team. You will be responsible for designing, developing, and maintaining scalable web applications using modern technologies.",
+    "requirements": [
+      "5+ years of experience in software development",
+      "Strong proficiency in Python, JavaScript, and React",
+      "Experience with cloud platforms (AWS, Azure, or GCP)",
+      "Knowledge of microservices architecture",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Node.js and MongoDB",
+      "Familiarity with Docker and Kubernetes",
+      "Understanding of CI/CD pipelines",
+      "Strong problem-solving and communication skills"
+    ],
+    "skills_required": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "experience_required": 5,
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "salary_range": "$120K - $180K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_11",
+    "title": "Data Scientist",
+    "company": "DataTech Solutions 11",
+    "description": "Join our data science team to build machine learning models and drive data-driven decisions. You will work on complex problems and develop innovative solutions.",
+    "requirements": [
+      "3+ years of experience in data science or machine learning",
+      "Strong programming skills in Python",
+      "Experience with TensorFlow, PyTorch, or scikit-learn",
+      "Knowledge of SQL and data manipulation",
+      "Master's degree in Data Science, Statistics, or related field"
+    ],
+    "qualifications": [
+      "Experience with big data technologies (Spark, Hadoop)",
+      "Familiarity with cloud platforms (AWS, GCP)",
+      "Strong statistical analysis skills",
+      "Experience with A/B testing and experimentation"
+    ],
+    "skills_required": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "experience_required": 3,
+    "location": "New York, NY",
+    "job_type": "Full-time",
+    "salary_range": "$100K - $150K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_12",
+    "title": "DevOps Engineer",
+    "company": "CloudFirst Inc 12",
+    "description": "We are seeking a DevOps Engineer to help us build and maintain our cloud infrastructure. You will be responsible for automation, monitoring, and ensuring system reliability.",
+    "requirements": [
+      "4+ years of experience in DevOps or SRE",
+      "Strong knowledge of AWS, Docker, and Kubernetes",
+      "Experience with CI/CD pipelines and automation",
+      "Proficiency in Python, Bash, and Linux",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Terraform and Infrastructure as Code",
+      "Knowledge of monitoring tools (Prometheus, Grafana)",
+      "Understanding of security best practices",
+      "Experience with microservices architecture"
+    ],
+    "skills_required": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Python",
+      "Bash"
+    ],
+    "experience_required": 4,
+    "location": "Austin, TX",
+    "job_type": "Full-time",
+    "salary_range": "$110K - $160K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_13",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp 13",
+    "description": "We are looking for a talented Senior Software Engineer to join our growing team. You will be responsible for designing, developing, and maintaining scalable web applications using modern technologies.",
+    "requirements": [
+      "5+ years of experience in software development",
+      "Strong proficiency in Python, JavaScript, and React",
+      "Experience with cloud platforms (AWS, Azure, or GCP)",
+      "Knowledge of microservices architecture",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Node.js and MongoDB",
+      "Familiarity with Docker and Kubernetes",
+      "Understanding of CI/CD pipelines",
+      "Strong problem-solving and communication skills"
+    ],
+    "skills_required": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "experience_required": 5,
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "salary_range": "$120K - $180K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_14",
+    "title": "Data Scientist",
+    "company": "DataTech Solutions 14",
+    "description": "Join our data science team to build machine learning models and drive data-driven decisions. You will work on complex problems and develop innovative solutions.",
+    "requirements": [
+      "3+ years of experience in data science or machine learning",
+      "Strong programming skills in Python",
+      "Experience with TensorFlow, PyTorch, or scikit-learn",
+      "Knowledge of SQL and data manipulation",
+      "Master's degree in Data Science, Statistics, or related field"
+    ],
+    "qualifications": [
+      "Experience with big data technologies (Spark, Hadoop)",
+      "Familiarity with cloud platforms (AWS, GCP)",
+      "Strong statistical analysis skills",
+      "Experience with A/B testing and experimentation"
+    ],
+    "skills_required": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "experience_required": 3,
+    "location": "New York, NY",
+    "job_type": "Full-time",
+    "salary_range": "$100K - $150K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_15",
+    "title": "DevOps Engineer",
+    "company": "CloudFirst Inc 15",
+    "description": "We are seeking a DevOps Engineer to help us build and maintain our cloud infrastructure. You will be responsible for automation, monitoring, and ensuring system reliability.",
+    "requirements": [
+      "4+ years of experience in DevOps or SRE",
+      "Strong knowledge of AWS, Docker, and Kubernetes",
+      "Experience with CI/CD pipelines and automation",
+      "Proficiency in Python, Bash, and Linux",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Terraform and Infrastructure as Code",
+      "Knowledge of monitoring tools (Prometheus, Grafana)",
+      "Understanding of security best practices",
+      "Experience with microservices architecture"
+    ],
+    "skills_required": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Python",
+      "Bash"
+    ],
+    "experience_required": 4,
+    "location": "Austin, TX",
+    "job_type": "Full-time",
+    "salary_range": "$110K - $160K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_16",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp 16",
+    "description": "We are looking for a talented Senior Software Engineer to join our growing team. You will be responsible for designing, developing, and maintaining scalable web applications using modern technologies.",
+    "requirements": [
+      "5+ years of experience in software development",
+      "Strong proficiency in Python, JavaScript, and React",
+      "Experience with cloud platforms (AWS, Azure, or GCP)",
+      "Knowledge of microservices architecture",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Node.js and MongoDB",
+      "Familiarity with Docker and Kubernetes",
+      "Understanding of CI/CD pipelines",
+      "Strong problem-solving and communication skills"
+    ],
+    "skills_required": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "experience_required": 5,
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "salary_range": "$120K - $180K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_17",
+    "title": "Data Scientist",
+    "company": "DataTech Solutions 17",
+    "description": "Join our data science team to build machine learning models and drive data-driven decisions. You will work on complex problems and develop innovative solutions.",
+    "requirements": [
+      "3+ years of experience in data science or machine learning",
+      "Strong programming skills in Python",
+      "Experience with TensorFlow, PyTorch, or scikit-learn",
+      "Knowledge of SQL and data manipulation",
+      "Master's degree in Data Science, Statistics, or related field"
+    ],
+    "qualifications": [
+      "Experience with big data technologies (Spark, Hadoop)",
+      "Familiarity with cloud platforms (AWS, GCP)",
+      "Strong statistical analysis skills",
+      "Experience with A/B testing and experimentation"
+    ],
+    "skills_required": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "experience_required": 3,
+    "location": "New York, NY",
+    "job_type": "Full-time",
+    "salary_range": "$100K - $150K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_18",
+    "title": "DevOps Engineer",
+    "company": "CloudFirst Inc 18",
+    "description": "We are seeking a DevOps Engineer to help us build and maintain our cloud infrastructure. You will be responsible for automation, monitoring, and ensuring system reliability.",
+    "requirements": [
+      "4+ years of experience in DevOps or SRE",
+      "Strong knowledge of AWS, Docker, and Kubernetes",
+      "Experience with CI/CD pipelines and automation",
+      "Proficiency in Python, Bash, and Linux",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Terraform and Infrastructure as Code",
+      "Knowledge of monitoring tools (Prometheus, Grafana)",
+      "Understanding of security best practices",
+      "Experience with microservices architecture"
+    ],
+    "skills_required": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Python",
+      "Bash"
+    ],
+    "experience_required": 4,
+    "location": "Austin, TX",
+    "job_type": "Full-time",
+    "salary_range": "$110K - $160K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_19",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp 19",
+    "description": "We are looking for a talented Senior Software Engineer to join our growing team. You will be responsible for designing, developing, and maintaining scalable web applications using modern technologies.",
+    "requirements": [
+      "5+ years of experience in software development",
+      "Strong proficiency in Python, JavaScript, and React",
+      "Experience with cloud platforms (AWS, Azure, or GCP)",
+      "Knowledge of microservices architecture",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Node.js and MongoDB",
+      "Familiarity with Docker and Kubernetes",
+      "Understanding of CI/CD pipelines",
+      "Strong problem-solving and communication skills"
+    ],
+    "skills_required": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "experience_required": 5,
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "salary_range": "$120K - $180K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_20",
+    "title": "Data Scientist",
+    "company": "DataTech Solutions 20",
+    "description": "Join our data science team to build machine learning models and drive data-driven decisions. You will work on complex problems and develop innovative solutions.",
+    "requirements": [
+      "3+ years of experience in data science or machine learning",
+      "Strong programming skills in Python",
+      "Experience with TensorFlow, PyTorch, or scikit-learn",
+      "Knowledge of SQL and data manipulation",
+      "Master's degree in Data Science, Statistics, or related field"
+    ],
+    "qualifications": [
+      "Experience with big data technologies (Spark, Hadoop)",
+      "Familiarity with cloud platforms (AWS, GCP)",
+      "Strong statistical analysis skills",
+      "Experience with A/B testing and experimentation"
+    ],
+    "skills_required": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "experience_required": 3,
+    "location": "New York, NY",
+    "job_type": "Full-time",
+    "salary_range": "$100K - $150K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_21",
+    "title": "DevOps Engineer",
+    "company": "CloudFirst Inc 21",
+    "description": "We are seeking a DevOps Engineer to help us build and maintain our cloud infrastructure. You will be responsible for automation, monitoring, and ensuring system reliability.",
+    "requirements": [
+      "4+ years of experience in DevOps or SRE",
+      "Strong knowledge of AWS, Docker, and Kubernetes",
+      "Experience with CI/CD pipelines and automation",
+      "Proficiency in Python, Bash, and Linux",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Terraform and Infrastructure as Code",
+      "Knowledge of monitoring tools (Prometheus, Grafana)",
+      "Understanding of security best practices",
+      "Experience with microservices architecture"
+    ],
+    "skills_required": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Python",
+      "Bash"
+    ],
+    "experience_required": 4,
+    "location": "Austin, TX",
+    "job_type": "Full-time",
+    "salary_range": "$110K - $160K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_22",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp 22",
+    "description": "We are looking for a talented Senior Software Engineer to join our growing team. You will be responsible for designing, developing, and maintaining scalable web applications using modern technologies.",
+    "requirements": [
+      "5+ years of experience in software development",
+      "Strong proficiency in Python, JavaScript, and React",
+      "Experience with cloud platforms (AWS, Azure, or GCP)",
+      "Knowledge of microservices architecture",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Node.js and MongoDB",
+      "Familiarity with Docker and Kubernetes",
+      "Understanding of CI/CD pipelines",
+      "Strong problem-solving and communication skills"
+    ],
+    "skills_required": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "experience_required": 5,
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "salary_range": "$120K - $180K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_23",
+    "title": "Data Scientist",
+    "company": "DataTech Solutions 23",
+    "description": "Join our data science team to build machine learning models and drive data-driven decisions. You will work on complex problems and develop innovative solutions.",
+    "requirements": [
+      "3+ years of experience in data science or machine learning",
+      "Strong programming skills in Python",
+      "Experience with TensorFlow, PyTorch, or scikit-learn",
+      "Knowledge of SQL and data manipulation",
+      "Master's degree in Data Science, Statistics, or related field"
+    ],
+    "qualifications": [
+      "Experience with big data technologies (Spark, Hadoop)",
+      "Familiarity with cloud platforms (AWS, GCP)",
+      "Strong statistical analysis skills",
+      "Experience with A/B testing and experimentation"
+    ],
+    "skills_required": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "experience_required": 3,
+    "location": "New York, NY",
+    "job_type": "Full-time",
+    "salary_range": "$100K - $150K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_24",
+    "title": "DevOps Engineer",
+    "company": "CloudFirst Inc 24",
+    "description": "We are seeking a DevOps Engineer to help us build and maintain our cloud infrastructure. You will be responsible for automation, monitoring, and ensuring system reliability.",
+    "requirements": [
+      "4+ years of experience in DevOps or SRE",
+      "Strong knowledge of AWS, Docker, and Kubernetes",
+      "Experience with CI/CD pipelines and automation",
+      "Proficiency in Python, Bash, and Linux",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Terraform and Infrastructure as Code",
+      "Knowledge of monitoring tools (Prometheus, Grafana)",
+      "Understanding of security best practices",
+      "Experience with microservices architecture"
+    ],
+    "skills_required": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Python",
+      "Bash"
+    ],
+    "experience_required": 4,
+    "location": "Austin, TX",
+    "job_type": "Full-time",
+    "salary_range": "$110K - $160K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_25",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp 25",
+    "description": "We are looking for a talented Senior Software Engineer to join our growing team. You will be responsible for designing, developing, and maintaining scalable web applications using modern technologies.",
+    "requirements": [
+      "5+ years of experience in software development",
+      "Strong proficiency in Python, JavaScript, and React",
+      "Experience with cloud platforms (AWS, Azure, or GCP)",
+      "Knowledge of microservices architecture",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Node.js and MongoDB",
+      "Familiarity with Docker and Kubernetes",
+      "Understanding of CI/CD pipelines",
+      "Strong problem-solving and communication skills"
+    ],
+    "skills_required": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "experience_required": 5,
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "salary_range": "$120K - $180K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_26",
+    "title": "Data Scientist",
+    "company": "DataTech Solutions 26",
+    "description": "Join our data science team to build machine learning models and drive data-driven decisions. You will work on complex problems and develop innovative solutions.",
+    "requirements": [
+      "3+ years of experience in data science or machine learning",
+      "Strong programming skills in Python",
+      "Experience with TensorFlow, PyTorch, or scikit-learn",
+      "Knowledge of SQL and data manipulation",
+      "Master's degree in Data Science, Statistics, or related field"
+    ],
+    "qualifications": [
+      "Experience with big data technologies (Spark, Hadoop)",
+      "Familiarity with cloud platforms (AWS, GCP)",
+      "Strong statistical analysis skills",
+      "Experience with A/B testing and experimentation"
+    ],
+    "skills_required": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "experience_required": 3,
+    "location": "New York, NY",
+    "job_type": "Full-time",
+    "salary_range": "$100K - $150K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_27",
+    "title": "DevOps Engineer",
+    "company": "CloudFirst Inc 27",
+    "description": "We are seeking a DevOps Engineer to help us build and maintain our cloud infrastructure. You will be responsible for automation, monitoring, and ensuring system reliability.",
+    "requirements": [
+      "4+ years of experience in DevOps or SRE",
+      "Strong knowledge of AWS, Docker, and Kubernetes",
+      "Experience with CI/CD pipelines and automation",
+      "Proficiency in Python, Bash, and Linux",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Terraform and Infrastructure as Code",
+      "Knowledge of monitoring tools (Prometheus, Grafana)",
+      "Understanding of security best practices",
+      "Experience with microservices architecture"
+    ],
+    "skills_required": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Python",
+      "Bash"
+    ],
+    "experience_required": 4,
+    "location": "Austin, TX",
+    "job_type": "Full-time",
+    "salary_range": "$110K - $160K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_28",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp 28",
+    "description": "We are looking for a talented Senior Software Engineer to join our growing team. You will be responsible for designing, developing, and maintaining scalable web applications using modern technologies.",
+    "requirements": [
+      "5+ years of experience in software development",
+      "Strong proficiency in Python, JavaScript, and React",
+      "Experience with cloud platforms (AWS, Azure, or GCP)",
+      "Knowledge of microservices architecture",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Node.js and MongoDB",
+      "Familiarity with Docker and Kubernetes",
+      "Understanding of CI/CD pipelines",
+      "Strong problem-solving and communication skills"
+    ],
+    "skills_required": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "experience_required": 5,
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "salary_range": "$120K - $180K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_29",
+    "title": "Data Scientist",
+    "company": "DataTech Solutions 29",
+    "description": "Join our data science team to build machine learning models and drive data-driven decisions. You will work on complex problems and develop innovative solutions.",
+    "requirements": [
+      "3+ years of experience in data science or machine learning",
+      "Strong programming skills in Python",
+      "Experience with TensorFlow, PyTorch, or scikit-learn",
+      "Knowledge of SQL and data manipulation",
+      "Master's degree in Data Science, Statistics, or related field"
+    ],
+    "qualifications": [
+      "Experience with big data technologies (Spark, Hadoop)",
+      "Familiarity with cloud platforms (AWS, GCP)",
+      "Strong statistical analysis skills",
+      "Experience with A/B testing and experimentation"
+    ],
+    "skills_required": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "experience_required": 3,
+    "location": "New York, NY",
+    "job_type": "Full-time",
+    "salary_range": "$100K - $150K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_30",
+    "title": "DevOps Engineer",
+    "company": "CloudFirst Inc 30",
+    "description": "We are seeking a DevOps Engineer to help us build and maintain our cloud infrastructure. You will be responsible for automation, monitoring, and ensuring system reliability.",
+    "requirements": [
+      "4+ years of experience in DevOps or SRE",
+      "Strong knowledge of AWS, Docker, and Kubernetes",
+      "Experience with CI/CD pipelines and automation",
+      "Proficiency in Python, Bash, and Linux",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Terraform and Infrastructure as Code",
+      "Knowledge of monitoring tools (Prometheus, Grafana)",
+      "Understanding of security best practices",
+      "Experience with microservices architecture"
+    ],
+    "skills_required": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Python",
+      "Bash"
+    ],
+    "experience_required": 4,
+    "location": "Austin, TX",
+    "job_type": "Full-time",
+    "salary_range": "$110K - $160K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_31",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp 31",
+    "description": "We are looking for a talented Senior Software Engineer to join our growing team. You will be responsible for designing, developing, and maintaining scalable web applications using modern technologies.",
+    "requirements": [
+      "5+ years of experience in software development",
+      "Strong proficiency in Python, JavaScript, and React",
+      "Experience with cloud platforms (AWS, Azure, or GCP)",
+      "Knowledge of microservices architecture",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Node.js and MongoDB",
+      "Familiarity with Docker and Kubernetes",
+      "Understanding of CI/CD pipelines",
+      "Strong problem-solving and communication skills"
+    ],
+    "skills_required": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "experience_required": 5,
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "salary_range": "$120K - $180K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_32",
+    "title": "Data Scientist",
+    "company": "DataTech Solutions 32",
+    "description": "Join our data science team to build machine learning models and drive data-driven decisions. You will work on complex problems and develop innovative solutions.",
+    "requirements": [
+      "3+ years of experience in data science or machine learning",
+      "Strong programming skills in Python",
+      "Experience with TensorFlow, PyTorch, or scikit-learn",
+      "Knowledge of SQL and data manipulation",
+      "Master's degree in Data Science, Statistics, or related field"
+    ],
+    "qualifications": [
+      "Experience with big data technologies (Spark, Hadoop)",
+      "Familiarity with cloud platforms (AWS, GCP)",
+      "Strong statistical analysis skills",
+      "Experience with A/B testing and experimentation"
+    ],
+    "skills_required": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "experience_required": 3,
+    "location": "New York, NY",
+    "job_type": "Full-time",
+    "salary_range": "$100K - $150K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_33",
+    "title": "DevOps Engineer",
+    "company": "CloudFirst Inc 33",
+    "description": "We are seeking a DevOps Engineer to help us build and maintain our cloud infrastructure. You will be responsible for automation, monitoring, and ensuring system reliability.",
+    "requirements": [
+      "4+ years of experience in DevOps or SRE",
+      "Strong knowledge of AWS, Docker, and Kubernetes",
+      "Experience with CI/CD pipelines and automation",
+      "Proficiency in Python, Bash, and Linux",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Terraform and Infrastructure as Code",
+      "Knowledge of monitoring tools (Prometheus, Grafana)",
+      "Understanding of security best practices",
+      "Experience with microservices architecture"
+    ],
+    "skills_required": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Python",
+      "Bash"
+    ],
+    "experience_required": 4,
+    "location": "Austin, TX",
+    "job_type": "Full-time",
+    "salary_range": "$110K - $160K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_34",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp 34",
+    "description": "We are looking for a talented Senior Software Engineer to join our growing team. You will be responsible for designing, developing, and maintaining scalable web applications using modern technologies.",
+    "requirements": [
+      "5+ years of experience in software development",
+      "Strong proficiency in Python, JavaScript, and React",
+      "Experience with cloud platforms (AWS, Azure, or GCP)",
+      "Knowledge of microservices architecture",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Node.js and MongoDB",
+      "Familiarity with Docker and Kubernetes",
+      "Understanding of CI/CD pipelines",
+      "Strong problem-solving and communication skills"
+    ],
+    "skills_required": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "experience_required": 5,
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "salary_range": "$120K - $180K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_35",
+    "title": "Data Scientist",
+    "company": "DataTech Solutions 35",
+    "description": "Join our data science team to build machine learning models and drive data-driven decisions. You will work on complex problems and develop innovative solutions.",
+    "requirements": [
+      "3+ years of experience in data science or machine learning",
+      "Strong programming skills in Python",
+      "Experience with TensorFlow, PyTorch, or scikit-learn",
+      "Knowledge of SQL and data manipulation",
+      "Master's degree in Data Science, Statistics, or related field"
+    ],
+    "qualifications": [
+      "Experience with big data technologies (Spark, Hadoop)",
+      "Familiarity with cloud platforms (AWS, GCP)",
+      "Strong statistical analysis skills",
+      "Experience with A/B testing and experimentation"
+    ],
+    "skills_required": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "experience_required": 3,
+    "location": "New York, NY",
+    "job_type": "Full-time",
+    "salary_range": "$100K - $150K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_36",
+    "title": "DevOps Engineer",
+    "company": "CloudFirst Inc 36",
+    "description": "We are seeking a DevOps Engineer to help us build and maintain our cloud infrastructure. You will be responsible for automation, monitoring, and ensuring system reliability.",
+    "requirements": [
+      "4+ years of experience in DevOps or SRE",
+      "Strong knowledge of AWS, Docker, and Kubernetes",
+      "Experience with CI/CD pipelines and automation",
+      "Proficiency in Python, Bash, and Linux",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Terraform and Infrastructure as Code",
+      "Knowledge of monitoring tools (Prometheus, Grafana)",
+      "Understanding of security best practices",
+      "Experience with microservices architecture"
+    ],
+    "skills_required": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Python",
+      "Bash"
+    ],
+    "experience_required": 4,
+    "location": "Austin, TX",
+    "job_type": "Full-time",
+    "salary_range": "$110K - $160K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_37",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp 37",
+    "description": "We are looking for a talented Senior Software Engineer to join our growing team. You will be responsible for designing, developing, and maintaining scalable web applications using modern technologies.",
+    "requirements": [
+      "5+ years of experience in software development",
+      "Strong proficiency in Python, JavaScript, and React",
+      "Experience with cloud platforms (AWS, Azure, or GCP)",
+      "Knowledge of microservices architecture",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Node.js and MongoDB",
+      "Familiarity with Docker and Kubernetes",
+      "Understanding of CI/CD pipelines",
+      "Strong problem-solving and communication skills"
+    ],
+    "skills_required": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "experience_required": 5,
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "salary_range": "$120K - $180K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_38",
+    "title": "Data Scientist",
+    "company": "DataTech Solutions 38",
+    "description": "Join our data science team to build machine learning models and drive data-driven decisions. You will work on complex problems and develop innovative solutions.",
+    "requirements": [
+      "3+ years of experience in data science or machine learning",
+      "Strong programming skills in Python",
+      "Experience with TensorFlow, PyTorch, or scikit-learn",
+      "Knowledge of SQL and data manipulation",
+      "Master's degree in Data Science, Statistics, or related field"
+    ],
+    "qualifications": [
+      "Experience with big data technologies (Spark, Hadoop)",
+      "Familiarity with cloud platforms (AWS, GCP)",
+      "Strong statistical analysis skills",
+      "Experience with A/B testing and experimentation"
+    ],
+    "skills_required": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "experience_required": 3,
+    "location": "New York, NY",
+    "job_type": "Full-time",
+    "salary_range": "$100K - $150K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_39",
+    "title": "DevOps Engineer",
+    "company": "CloudFirst Inc 39",
+    "description": "We are seeking a DevOps Engineer to help us build and maintain our cloud infrastructure. You will be responsible for automation, monitoring, and ensuring system reliability.",
+    "requirements": [
+      "4+ years of experience in DevOps or SRE",
+      "Strong knowledge of AWS, Docker, and Kubernetes",
+      "Experience with CI/CD pipelines and automation",
+      "Proficiency in Python, Bash, and Linux",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Terraform and Infrastructure as Code",
+      "Knowledge of monitoring tools (Prometheus, Grafana)",
+      "Understanding of security best practices",
+      "Experience with microservices architecture"
+    ],
+    "skills_required": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Python",
+      "Bash"
+    ],
+    "experience_required": 4,
+    "location": "Austin, TX",
+    "job_type": "Full-time",
+    "salary_range": "$110K - $160K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_40",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp 40",
+    "description": "We are looking for a talented Senior Software Engineer to join our growing team. You will be responsible for designing, developing, and maintaining scalable web applications using modern technologies.",
+    "requirements": [
+      "5+ years of experience in software development",
+      "Strong proficiency in Python, JavaScript, and React",
+      "Experience with cloud platforms (AWS, Azure, or GCP)",
+      "Knowledge of microservices architecture",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Node.js and MongoDB",
+      "Familiarity with Docker and Kubernetes",
+      "Understanding of CI/CD pipelines",
+      "Strong problem-solving and communication skills"
+    ],
+    "skills_required": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "experience_required": 5,
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "salary_range": "$120K - $180K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_41",
+    "title": "Data Scientist",
+    "company": "DataTech Solutions 41",
+    "description": "Join our data science team to build machine learning models and drive data-driven decisions. You will work on complex problems and develop innovative solutions.",
+    "requirements": [
+      "3+ years of experience in data science or machine learning",
+      "Strong programming skills in Python",
+      "Experience with TensorFlow, PyTorch, or scikit-learn",
+      "Knowledge of SQL and data manipulation",
+      "Master's degree in Data Science, Statistics, or related field"
+    ],
+    "qualifications": [
+      "Experience with big data technologies (Spark, Hadoop)",
+      "Familiarity with cloud platforms (AWS, GCP)",
+      "Strong statistical analysis skills",
+      "Experience with A/B testing and experimentation"
+    ],
+    "skills_required": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "experience_required": 3,
+    "location": "New York, NY",
+    "job_type": "Full-time",
+    "salary_range": "$100K - $150K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_42",
+    "title": "DevOps Engineer",
+    "company": "CloudFirst Inc 42",
+    "description": "We are seeking a DevOps Engineer to help us build and maintain our cloud infrastructure. You will be responsible for automation, monitoring, and ensuring system reliability.",
+    "requirements": [
+      "4+ years of experience in DevOps or SRE",
+      "Strong knowledge of AWS, Docker, and Kubernetes",
+      "Experience with CI/CD pipelines and automation",
+      "Proficiency in Python, Bash, and Linux",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Terraform and Infrastructure as Code",
+      "Knowledge of monitoring tools (Prometheus, Grafana)",
+      "Understanding of security best practices",
+      "Experience with microservices architecture"
+    ],
+    "skills_required": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Python",
+      "Bash"
+    ],
+    "experience_required": 4,
+    "location": "Austin, TX",
+    "job_type": "Full-time",
+    "salary_range": "$110K - $160K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_43",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp 43",
+    "description": "We are looking for a talented Senior Software Engineer to join our growing team. You will be responsible for designing, developing, and maintaining scalable web applications using modern technologies.",
+    "requirements": [
+      "5+ years of experience in software development",
+      "Strong proficiency in Python, JavaScript, and React",
+      "Experience with cloud platforms (AWS, Azure, or GCP)",
+      "Knowledge of microservices architecture",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Node.js and MongoDB",
+      "Familiarity with Docker and Kubernetes",
+      "Understanding of CI/CD pipelines",
+      "Strong problem-solving and communication skills"
+    ],
+    "skills_required": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "experience_required": 5,
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "salary_range": "$120K - $180K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_44",
+    "title": "Data Scientist",
+    "company": "DataTech Solutions 44",
+    "description": "Join our data science team to build machine learning models and drive data-driven decisions. You will work on complex problems and develop innovative solutions.",
+    "requirements": [
+      "3+ years of experience in data science or machine learning",
+      "Strong programming skills in Python",
+      "Experience with TensorFlow, PyTorch, or scikit-learn",
+      "Knowledge of SQL and data manipulation",
+      "Master's degree in Data Science, Statistics, or related field"
+    ],
+    "qualifications": [
+      "Experience with big data technologies (Spark, Hadoop)",
+      "Familiarity with cloud platforms (AWS, GCP)",
+      "Strong statistical analysis skills",
+      "Experience with A/B testing and experimentation"
+    ],
+    "skills_required": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "experience_required": 3,
+    "location": "New York, NY",
+    "job_type": "Full-time",
+    "salary_range": "$100K - $150K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_45",
+    "title": "DevOps Engineer",
+    "company": "CloudFirst Inc 45",
+    "description": "We are seeking a DevOps Engineer to help us build and maintain our cloud infrastructure. You will be responsible for automation, monitoring, and ensuring system reliability.",
+    "requirements": [
+      "4+ years of experience in DevOps or SRE",
+      "Strong knowledge of AWS, Docker, and Kubernetes",
+      "Experience with CI/CD pipelines and automation",
+      "Proficiency in Python, Bash, and Linux",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Terraform and Infrastructure as Code",
+      "Knowledge of monitoring tools (Prometheus, Grafana)",
+      "Understanding of security best practices",
+      "Experience with microservices architecture"
+    ],
+    "skills_required": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Python",
+      "Bash"
+    ],
+    "experience_required": 4,
+    "location": "Austin, TX",
+    "job_type": "Full-time",
+    "salary_range": "$110K - $160K",
+    "created_at": "2026-02-15T22:26:18.976449",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_46",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp 46",
+    "description": "We are looking for a talented Senior Software Engineer to join our growing team. You will be responsible for designing, developing, and maintaining scalable web applications using modern technologies.",
+    "requirements": [
+      "5+ years of experience in software development",
+      "Strong proficiency in Python, JavaScript, and React",
+      "Experience with cloud platforms (AWS, Azure, or GCP)",
+      "Knowledge of microservices architecture",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Node.js and MongoDB",
+      "Familiarity with Docker and Kubernetes",
+      "Understanding of CI/CD pipelines",
+      "Strong problem-solving and communication skills"
+    ],
+    "skills_required": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "experience_required": 5,
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "salary_range": "$120K - $180K",
+    "created_at": "2026-02-15T22:26:18.976972",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_47",
+    "title": "Data Scientist",
+    "company": "DataTech Solutions 47",
+    "description": "Join our data science team to build machine learning models and drive data-driven decisions. You will work on complex problems and develop innovative solutions.",
+    "requirements": [
+      "3+ years of experience in data science or machine learning",
+      "Strong programming skills in Python",
+      "Experience with TensorFlow, PyTorch, or scikit-learn",
+      "Knowledge of SQL and data manipulation",
+      "Master's degree in Data Science, Statistics, or related field"
+    ],
+    "qualifications": [
+      "Experience with big data technologies (Spark, Hadoop)",
+      "Familiarity with cloud platforms (AWS, GCP)",
+      "Strong statistical analysis skills",
+      "Experience with A/B testing and experimentation"
+    ],
+    "skills_required": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "experience_required": 3,
+    "location": "New York, NY",
+    "job_type": "Full-time",
+    "salary_range": "$100K - $150K",
+    "created_at": "2026-02-15T22:26:18.976972",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_48",
+    "title": "DevOps Engineer",
+    "company": "CloudFirst Inc 48",
+    "description": "We are seeking a DevOps Engineer to help us build and maintain our cloud infrastructure. You will be responsible for automation, monitoring, and ensuring system reliability.",
+    "requirements": [
+      "4+ years of experience in DevOps or SRE",
+      "Strong knowledge of AWS, Docker, and Kubernetes",
+      "Experience with CI/CD pipelines and automation",
+      "Proficiency in Python, Bash, and Linux",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Terraform and Infrastructure as Code",
+      "Knowledge of monitoring tools (Prometheus, Grafana)",
+      "Understanding of security best practices",
+      "Experience with microservices architecture"
+    ],
+    "skills_required": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Python",
+      "Bash"
+    ],
+    "experience_required": 4,
+    "location": "Austin, TX",
+    "job_type": "Full-time",
+    "salary_range": "$110K - $160K",
+    "created_at": "2026-02-15T22:26:18.976972",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_49",
+    "title": "Senior Software Engineer",
+    "company": "TechCorp 49",
+    "description": "We are looking for a talented Senior Software Engineer to join our growing team. You will be responsible for designing, developing, and maintaining scalable web applications using modern technologies.",
+    "requirements": [
+      "5+ years of experience in software development",
+      "Strong proficiency in Python, JavaScript, and React",
+      "Experience with cloud platforms (AWS, Azure, or GCP)",
+      "Knowledge of microservices architecture",
+      "Bachelor's degree in Computer Science or related field"
+    ],
+    "qualifications": [
+      "Experience with Node.js and MongoDB",
+      "Familiarity with Docker and Kubernetes",
+      "Understanding of CI/CD pipelines",
+      "Strong problem-solving and communication skills"
+    ],
+    "skills_required": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "experience_required": 5,
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "salary_range": "$120K - $180K",
+    "created_at": "2026-02-15T22:26:18.976972",
+    "source": "kaggle_job_dataset"
+  },
+  {
+    "id": "real_job_50",
+    "title": "Data Scientist",
+    "company": "DataTech Solutions 50",
+    "description": "Join our data science team to build machine learning models and drive data-driven decisions. You will work on complex problems and develop innovative solutions.",
+    "requirements": [
+      "3+ years of experience in data science or machine learning",
+      "Strong programming skills in Python",
+      "Experience with TensorFlow, PyTorch, or scikit-learn",
+      "Knowledge of SQL and data manipulation",
+      "Master's degree in Data Science, Statistics, or related field"
+    ],
+    "qualifications": [
+      "Experience with big data technologies (Spark, Hadoop)",
+      "Familiarity with cloud platforms (AWS, GCP)",
+      "Strong statistical analysis skills",
+      "Experience with A/B testing and experimentation"
+    ],
+    "skills_required": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "experience_required": 3,
+    "location": "New York, NY",
+    "job_type": "Full-time",
+    "salary_range": "$100K - $150K",
+    "created_at": "2026-02-15T22:26:18.976972",
+    "source": "kaggle_job_dataset"
+  }
+]
